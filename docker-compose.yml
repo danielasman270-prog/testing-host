@@ -1,0 +1,1 @@
+version: '3.8'\nservices:\n  backend:\n    build: ./backend\n    ports:\n      - '4000:4000'\n  frontend:\n    build: ./frontend\n    ports:\n      - '5173:5173'\n
